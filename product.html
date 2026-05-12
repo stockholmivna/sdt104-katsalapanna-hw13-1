@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | TechStore</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TechStore</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#products">Products</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="detail-section">
+      <a href="index.html" class="back-link">← Back to products</a>
+
+      <div id="productDetailContainer" class="detail-card">
+        <div class="loading-box">Loading product details...</div>
+      </div>
+
+      <div id="errorContainer" class="error-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Bonus Task — Dynamic Product Detail Page</p>
+  </footer>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/render.js"></script>
+  <script src="scripts/product-detail.js"></script>
+</body>
+</html>

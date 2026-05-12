@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 79,
+    "imageUrl": "images/product-a.svg",
+    "description": "Comfortable wireless headphones with clear sound, long battery life, and a lightweight design for everyday use.",
+    "specifications": [
+      "Battery life: up to 30 hours",
+      "Connection: Bluetooth 5.2",
+      "Charging: USB-C",
+      "Noise isolation: passive noise reduction"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "price": 129,
+    "imageUrl": "images/product-b.svg",
+    "description": "A modern smart watch that helps track daily activity, notifications, and basic health information.",
+    "specifications": [
+      "Display: 1.8-inch touch screen",
+      "Battery life: up to 7 days",
+      "Water resistance: splash resistant",
+      "Features: activity tracking, notifications, alarm"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Bluetooth Speaker",
+    "price": 59,
+    "imageUrl": "images/product-c.svg",
+    "description": "A portable Bluetooth speaker with strong sound and compact size, suitable for home, travel, and outdoor use.",
+    "specifications": [
+      "Battery life: up to 12 hours",
+      "Connection: Bluetooth",
+      "Charging: USB-C",
+      "Design: compact and portable"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Gaming Keyboard",
+    "price": 89,
+    "imageUrl": "images/product-d.svg",
+    "description": "A responsive gaming keyboard designed for comfortable typing, fast reaction time, and long-term durability.",
+    "specifications": [
+      "Layout: full-size keyboard",
+      "Backlight: RGB lighting",
+      "Connection: wired USB",
+      "Keys: mechanical-style switches"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "USB-C Hub",
+    "price": 45,
+    "imageUrl": "images/product-e.svg",
+    "description": "A compact USB-C hub that expands laptop connectivity with ports for accessories, storage devices, and displays.",
+    "specifications": [
+      "Ports: HDMI, USB-A, USB-C, SD card",
+      "Connection: USB-C",
+      "Material: aluminum body",
+      "Compatibility: laptops, tablets, and phones with USB-C"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Portable Charger",
+    "price": 39,
+    "imageUrl": "images/product-f.svg",
+    "description": "A lightweight portable charger that keeps devices powered during travel, study, and daily use.",
+    "specifications": [
+      "Capacity: 10000 mAh",
+      "Ports: USB-A and USB-C",
+      "Charging: fast charging support",
+      "Protection: overcharge protection"
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore | Promises in JavaScript</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">TechStore</a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#info">Information</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="loading-box">Loading homepage content...</div>
+    </section>
+
+    <section id="info" class="info-section">
+      <div class="section-heading">
+        <p class="section-label">Dynamic JSON Content</p>
+        <h2>Store Information</h2>
+      </div>
+      <div id="infoContainer" class="info-grid"></div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="section-heading">
+        <p class="section-label">Fetched Products</p>
+        <h2>Available Products</h2>
+        <p>
+          These product cards are created dynamically from
+          <strong>products.json</strong> using JavaScript.
+        </p>
+      </div>
+
+      <div id="productsContainer" class="products-grid"></div>
+    </section>
+
+    <section id="errorContainer" class="error-container"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>SDT 104 Homework 13 — Promises in JavaScript</p>
+  </footer>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/render.js"></script>
+  <script src="scripts/task1.js"></script>
+</body>
+</html>

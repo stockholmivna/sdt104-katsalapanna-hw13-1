@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphones",
+    "price": 79,
+    "imageUrl": "images/product-a.svg"
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "price": 129,
+    "imageUrl": "images/product-b.svg"
+  },
+  {
+    "id": 3,
+    "title": "Bluetooth Speaker",
+    "price": 59,
+    "imageUrl": "images/product-c.svg"
+  },
+  {
+    "id": 4,
+    "title": "Gaming Keyboard",
+    "price": 89,
+    "imageUrl": "images/product-d.svg"
+  },
+  {
+    "id": 5,
+    "title": "USB-C Hub",
+    "price": 45,
+    "imageUrl": "images/product-e.svg"
+  },
+  {
+    "id": 6,
+    "title": "Portable Charger",
+    "price": 39,
+    "imageUrl": "images/product-f.svg"
+  }
+]

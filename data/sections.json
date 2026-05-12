@@ -1,0 +1,23 @@
+{
+  "headerText": "Welcome to TechStore",
+  "subHeaderText": "Discover useful technology products loaded dynamically from local JSON files with JavaScript fetch, Promises, and DOM manipulation.",
+  "bannerImage": "images/banner.svg",
+  "infoSections": [
+    {
+      "title": "Our Values",
+      "content": "We focus on quality, practical design, and reliable products for everyday digital life."
+    },
+    {
+      "title": "Shipping Info",
+      "content": "We ship orders quickly and provide clear information about every product before purchase."
+    },
+    {
+      "title": "Dynamic Data",
+      "content": "This page does not hardcode product cards. JavaScript loads the product data from JSON and creates the page elements dynamically."
+    },
+    {
+      "title": "Error Handling",
+      "content": "If a JSON file fails to load, the website displays a friendly error message instead of breaking silently."
+    }
+  ]
+}
